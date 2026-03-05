@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Create an account Form</title>
+        <link href="Registration.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="left">
+                <div class="logo">AMU</div>
+                <button class="Back">Back to website <span>&rarr;</span></button>
+                <div class="image-text">
+                    <p>Capturing Moments,<br>Creating Memories</p>
+                    <div class="dot">
+                        <span></span><span></span><span class="active"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="form-wrapper">
+                    <!--Registration form-->
+                    <form id="register" method="POST" action="Registration_Form.php">
+                        <h1>Create an account</h1>
+                        <p>Already have an account? <a href="#" onclick="showLogin()">Log in</a></p>
+                        <div class="row">
+                            <input type="text" placeholder="First name" name="First_name" required>
+                            <input type="text" placeholder="Last name" name="Last_name" required>
+                        </div>
+                        <input type="email" placeholder="Email" name="email" required>
+                        <div class="password-box">
+                            <input type="password" id="registerPassword" placeholder="Enter your password" name="password" required>
+                            <span class="eyes-icon" onclick="togglePassword('registerPassword')">&#128065;</span>
+                        </div>
+                        <label><input type="checkbox" required><span>I agree to the <a href="#">Terms & Conditions</a></span></label>
+                        <button type="submit" class="submit" name="register">Create account</button>
+                        <div class="or">Or register with</div>
+                        <div class="button">
+                            <button type="button" class="google"><img src="google.jpg" alt="google">Google</button>
+                            <button type="button" class="Apple"><img src="apple1.png" alt="Apple">Apple</button>
+                        </div>
+                    </form>
+    
+                    <!--Login form-->
+                    <form id="login" method="POST" action="Login_Form.php" >
+                        <h1>Login</h1>
+                        <p>Don't have an account? <a href="#" onclick="showRegister()">Sign up</a></p>
+                        <input type="email" placeholder="Email" name="email" required>
+                        <div class="password-box">
+                            <input type="password" id="loginPassword" placeholder="Enter your password" name="password" required>
+                            <span class="eyes-icon" onclick="togglePassword('loginPassword')">&#128065;</span>
+                        </div>
+                        <label><input type="checkbox"><span> Remember me </span></label>
+                        <button type="submit" class="submit" name="login">Login</button>
+                        <div class="or">Or login with</div>
+                        <div class="button">
+                            <button type="button" class="google"><img src="google.jpg" alt="google">Google</button>
+                            <button type="button" class="Apple"><img src="apple1.png" alt="Apple">Apple</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    
+        <script src="script.js"> </script>
+    </body>
+    </html>
+    

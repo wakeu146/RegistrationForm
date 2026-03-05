@@ -1,0 +1,72 @@
+body{
+    font-family:  Arial, sans-serif;
+    font-weight: bold;
+
+}
+header{
+    background-image: url(image/Francis-Ngannou-frappe-par-un-deuil-Repose-en-paix-le-champion-pleure-la-mort-de.photo_.jpg);
+}
+/* style The nav bar*/
+nav{
+    
+    display: flex;
+    max-height: 700px;
+    
+}
+nav .logo{
+    
+    padding: 16px 14px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    border: 1px solid black;
+}
+li{
+    list-style-type: none;
+    display:flex;
+    margin-left: 600px;
+    box-sizing: border-box;
+
+}
+li a{
+    text-decoration: none;
+    padding: 16px 14px;
+    display: flex;
+    float: right;
+    color: white;
+    opacity: 0.5;
+    margin-left: 20px;
+}
+li a:hover{
+    opacity: 1;
+}
+li .active{
+    opacity: 1;
+}
+/* style the hero*/
+.hero{
+    padding: 200px;
+    display: flex;
+    padding-left: 0;
+    margin-left: 20px;
+}
+.logo{
+    color: white;
+}
+.text{
+    width: 37%;
+}
+.text .p p{
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    font-size: 40px;
+    line-height: 0;
+}
+
+.text p{
+    color: white;
+    font-size: 12px;
+}
+.text span{
+    color: green;
+}

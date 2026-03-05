@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: spring-boot-registration
+    env: java
+    buildCommand: "./mvnw clean package -DskipTests"
+    startCommand: "java -jar target/*.jar"
+    envVars:
+      - key: DB_HOST
+        fromDatabase:
+          name: registration_db
+          property: host
+      - key: DB_NAME
+        fromDatabase:
+          name: registration_db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: registration_db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: registration_db
+          property: password
+
+databases:
+  - name: registration_db
+    plan: free
+    mysqlMajorVersion: "8.0"
+
